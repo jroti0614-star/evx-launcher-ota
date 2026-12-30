@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.2.5",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.5.apk",
-  "sha256": "57555aeabc87f99c6ec9b056be42d7703ce7846c71ebac181d31c435c2612aaf",
-  "notes": "P1 자동 실행·프리셋 터치 충돌 수정(지연 중 아무 곳이나 누르면 즉시 취소·누른 프리셋만 실행) · 두 번째 분할 앱 누락 방지(전용 Handler + ApplicationContext, 화면이 내려가도 끝까지 실행 · 오버레이 권한 없으면 즉시 연달아 실행 · 실패 시 어떤 앱인지 Toast) · 기본 분할 모드(시스템 5:5 분할) 안정화 · 상시 사이드바(접이식 슬림 독) 기본 ON · 플로팅 퀵볼(뒤로·홈·최근 앱·앱 서랍·설정) + 최소 권한 접근성 서비스(화면 내용 읽지 않음)"
+  "versionCode": 11,
+  "versionName": "1.2.6",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.6.apk",
+  "sha256": "5094efb910757fd309de5838f4ad237f6f41d0a5a981bf33d5c8106b95f023fc",
+  "notes": "앱 시작 지연(1~40초)·좌·우 패널 간격(0.2~6.0초) 분리 + 인터넷 연결 후 자동 실행(최대 60초 대기, 초과 시 무한 대기 없이 스킵 안내) + 상시 사이드바 자동 접힘(끄기/1~5초, 기본 3초, 설정·앱 서랍·편집 화면에선 접히지 않음)·손잡이 길게 눌러 위아래 이동 + 같은 프리셋 재탭 새로고침·⇄ 좌우 바꾸기 + 퀵볼 3초 뒤 자동 흐려짐(0.35)·접근성 설정 바로가기 + 홈 시계 표시 형식 4종·배터리 % + 진단 정보 카드·복사 + 슬라이더 [기본값] 리셋 + 앱 서랍 길게 눌러 프리셋 배치 정돈 + 경계선 폭/터치 폭 설정 (권한 6개 그대로, OEM 런처 끄기 없음)"
 }
