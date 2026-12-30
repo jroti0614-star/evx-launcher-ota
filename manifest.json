@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.2.3",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.3.apk",
-  "sha256": "a1809d6d5f726897d999f256ca1123acbbb73ee9e15a715ab6e4c2745f35f31a",
-  "notes": "독 P1~P5 글자 라벨 제거 및 프리셋 아이콘(64dp)·추가/편집/앱/설정 버튼 아이콘(44dp) 확대 · 상시 사이드바 번호 라벨 제거·아이콘·홈 버튼 확대 · 앱 서랍 간격·아이콘 시인성 개선 (7열 10dp 간격 · 아이콘 60dp · 2줄 이름 · 타일 대비 강화)"
+  "versionCode": 9,
+  "versionName": "1.2.4",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.4.apk",
+  "sha256": "27e79ae55d9c9a91554e3671247311b0e4d39ee0785830d9800ff4c021800e1c",
+  "notes": "상시 사이드바·앱 서랍 이름 제거 및 아이콘 전용 개편(사이드바 96dp 슬림 바 · 아이콘 64dp · 홈/접기 38dp · 앱 서랍 8열 112dp 타일 · 아이콘 80dp) · 부팅·실행 시 P1 자동 실행 기본 ON (설정 → 시작에서 ON/OFF·대상 P1~P5 선택 · 사이드바 ⌂ 홈·이미 열린 런처 복귀 시 자동 실행 안 함)"
 }
