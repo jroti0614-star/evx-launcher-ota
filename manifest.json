@@ -1,0 +1,7 @@
+{
+  "versionCode": 6,
+  "versionName": "1.2.1",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.1.apk",
+  "sha256": "fd9512f75c8cd3e222598edc51224f64cbe97c8d14833790b9749cf44c3c617f",
+  "notes": "접이식 상시 사이드바 · 런처 풀스크린 · 둥근 분할 테두리 프레임 · GitHub 자동 OTA 기본 주소 반영"
+}
