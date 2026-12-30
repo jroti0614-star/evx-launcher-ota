@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.2",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.2.apk",
-  "sha256": "a19e561d1fd6125bad90d59b0bf716c3c66e1d3436cb545d1b3f0b897396fcc8",
-  "notes": "카링킷 오버레이·플로팅 권한 화면 우회 폴백 추가 (앱 정보 → 다른 앱 위에 표시) · 좌측 세로 독 132dp 여유 배치 · 접힌 독 열기 손잡이 잘림 수정 · 더 깊은 다크(#06090F)+절제된 무드등 글로우"
+  "versionCode": 8,
+  "versionName": "1.2.3",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.3.apk",
+  "sha256": "a1809d6d5f726897d999f256ca1123acbbb73ee9e15a715ab6e4c2745f35f31a",
+  "notes": "독 P1~P5 글자 라벨 제거 및 프리셋 아이콘(64dp)·추가/편집/앱/설정 버튼 아이콘(44dp) 확대 · 상시 사이드바 번호 라벨 제거·아이콘·홈 버튼 확대 · 앱 서랍 간격·아이콘 시인성 개선 (7열 10dp 간격 · 아이콘 60dp · 2줄 이름 · 타일 대비 강화)"
 }
