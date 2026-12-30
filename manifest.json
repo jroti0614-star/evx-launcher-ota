@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.2.6",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.6.apk",
-  "sha256": "5094efb910757fd309de5838f4ad237f6f41d0a5a981bf33d5c8106b95f023fc",
-  "notes": "앱 시작 지연(1~40초)·좌·우 패널 간격(0.2~6.0초) 분리 + 인터넷 연결 후 자동 실행(최대 60초 대기, 초과 시 무한 대기 없이 스킵 안내) + 상시 사이드바 자동 접힘(끄기/1~5초, 기본 3초, 설정·앱 서랍·편집 화면에선 접히지 않음)·손잡이 길게 눌러 위아래 이동 + 같은 프리셋 재탭 새로고침·⇄ 좌우 바꾸기 + 퀵볼 3초 뒤 자동 흐려짐(0.35)·접근성 설정 바로가기 + 홈 시계 표시 형식 4종·배터리 % + 진단 정보 카드·복사 + 슬라이더 [기본값] 리셋 + 앱 서랍 길게 눌러 프리셋 배치 정돈 + 경계선 폭/터치 폭 설정 (권한 6개 그대로, OEM 런처 끄기 없음)"
+  "versionCode": 12,
+  "versionName": "1.2.7",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.7.apk",
+  "sha256": "ffc0ffd8ff2ab629e745b2b66ee7f370c55a6689a9f53bbd3cf843f05b11bcbd",
+  "notes": "앱 이름 Byeol Drive 변경 + 시안·임시 문구 전체 제거(UI 정리) — 설정 상단 테마 배지·임시 테마 문구 삭제, 설정 레일 v1.2.7 표시, 홈 상단 BYEOL DRIVE · v1.2.7 · 오프라인, 진단·접근성 라벨 Byeol Drive, 백업 파일명 evx-split-settings-v1.2.7.json (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
 }
