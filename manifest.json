@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.2.4",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.4.apk",
-  "sha256": "27e79ae55d9c9a91554e3671247311b0e4d39ee0785830d9800ff4c021800e1c",
-  "notes": "상시 사이드바·앱 서랍 이름 제거 및 아이콘 전용 개편(사이드바 96dp 슬림 바 · 아이콘 64dp · 홈/접기 38dp · 앱 서랍 8열 112dp 타일 · 아이콘 80dp) · 부팅·실행 시 P1 자동 실행 기본 ON (설정 → 시작에서 ON/OFF·대상 P1~P5 선택 · 사이드바 ⌂ 홈·이미 열린 런처 복귀 시 자동 실행 안 함)"
+  "versionCode": 10,
+  "versionName": "1.2.5",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.5.apk",
+  "sha256": "57555aeabc87f99c6ec9b056be42d7703ce7846c71ebac181d31c435c2612aaf",
+  "notes": "P1 자동 실행·프리셋 터치 충돌 수정(지연 중 아무 곳이나 누르면 즉시 취소·누른 프리셋만 실행) · 두 번째 분할 앱 누락 방지(전용 Handler + ApplicationContext, 화면이 내려가도 끝까지 실행 · 오버레이 권한 없으면 즉시 연달아 실행 · 실패 시 어떤 앱인지 Toast) · 기본 분할 모드(시스템 5:5 분할) 안정화 · 상시 사이드바(접이식 슬림 독) 기본 ON · 플로팅 퀵볼(뒤로·홈·최근 앱·앱 서랍·설정) + 최소 권한 접근성 서비스(화면 내용 읽지 않음)"
 }
