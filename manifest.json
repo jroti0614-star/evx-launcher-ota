@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.2.10",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.10.apk",
-  "sha256": "1fafc9b40d740da2ba48d6b608f5687e32cee215f297dfb61f1fd5c171fa7153",
-  "notes": "독 고정·프리셋만 스크롤 — ① 상시 사이드바(독): 패널 위치 고정(세로 드래그 제거), 하단 ⌂ 홈 · ⚙ 설정 · ◂ 접기 는 스크롤 밖에 항상 고정, 가운데 프리셋 목록만 ScrollView 로 위아래 스크롤(아이콘 56dp 유지) ② 홈 독: 좌·우 세로 레일과 가로 독 모두 동작 버튼(추가·편집·앱·설정) 고정, 가운데 프리셋 영역만 스크롤 ③ 상시 사이드바 ⚙ 설정을 닫으면(뒤로가기·← 홈으로) 직전 분할 프리셋을 한 번 복원 — 홈에서 연 설정은 홈으로 유지 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
+  "versionCode": 16,
+  "versionName": "1.2.11",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.11.apk",
+  "sha256": "3b1a6725fd71628809a0dd1d1ce6997bb6baa58e9e52967287051ac8df30e931",
+  "notes": "앱 종료 후 프리셋 먹통 수정 — ① 앱(네이버지도 등)을 닫고 홈·상시 사이드바로 돌아온 뒤에도 프리셋(분할·단일)이 모두 정상 실행 ② 새 프리셋 탭·홈 복귀·사이드바 조작마다 이전 실행 대기·타임아웃·재시도 콜백을 무조건 취소(새 탭이 항상 우선) ③ 닫은 앱의 태스크가 남아 화면에 안 뜨는 경우 6초 뒤 태스크 초기화(CLEAR_TASK) → 8.5초 새 태스크 인스턴스(MULTIPLE_TASK)로 자동 복구, 다음 탭부터는 곧바로 새 태스크로 열기 ④ 늦게 뜬 앱에도 유예 5초 안이면 오른쪽 반쪽을 붙여 분할 유지 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
 }
