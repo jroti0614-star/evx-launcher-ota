@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "1.2.11",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.11.apk",
-  "sha256": "3b1a6725fd71628809a0dd1d1ce6997bb6baa58e9e52967287051ac8df30e931",
-  "notes": "앱 종료 후 프리셋 먹통 수정 — ① 앱(네이버지도 등)을 닫고 홈·상시 사이드바로 돌아온 뒤에도 프리셋(분할·단일)이 모두 정상 실행 ② 새 프리셋 탭·홈 복귀·사이드바 조작마다 이전 실행 대기·타임아웃·재시도 콜백을 무조건 취소(새 탭이 항상 우선) ③ 닫은 앱의 태스크가 남아 화면에 안 뜨는 경우 6초 뒤 태스크 초기화(CLEAR_TASK) → 8.5초 새 태스크 인스턴스(MULTIPLE_TASK)로 자동 복구, 다음 탭부터는 곧바로 새 태스크로 열기 ④ 늦게 뜬 앱에도 유예 5초 안이면 오른쪽 반쪽을 붙여 분할 유지 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
+  "versionCode": 17,
+  "versionName": "1.2.12",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.12.apk",
+  "sha256": "c2b7ad564d871ec2d44ef3b6bf6ccbedfb46ea4a3b104550b9e1fd83d15a4820",
+  "notes": "네이버지도 실행 불가 수정 — 실행 경로를 기본 홈(Launcher3)과 똑같은 표준 경로로 통일: LauncherApps.startMainActivity(런처 컴포넌트) 우선 → 실패 시 ACTION_MAIN+CATEGORY_LAUNCHER+컴포넌트+NEW_TASK|RESET_TASK_IF_NEEDED 인텐트로 startActivity 대체 ② v1.2.11 의 '막힘' 기억과 CLEAR_TASK·MULTIPLE_TASK·REORDER_TO_FRONT 재시도 삭제(네이버지도 프리셋·앱 서랍 모두 기본 홈과 같은 경로) ③ 실패 시 최근 실행 로그에 실제 action/component/flags/api 경로/예외 남김 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
 }
