@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.2.7",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.7.apk",
-  "sha256": "ffc0ffd8ff2ab629e745b2b66ee7f370c55a6689a9f53bbd3cf843f05b11bcbd",
-  "notes": "앱 이름 Byeol Drive 변경 + 시안·임시 문구 전체 제거(UI 정리) — 설정 상단 테마 배지·임시 테마 문구 삭제, 설정 레일 v1.2.7 표시, 홈 상단 BYEOL DRIVE · v1.2.7 · 오프라인, 진단·접근성 라벨 Byeol Drive, 백업 파일명 evx-split-settings-v1.2.7.json (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
+  "versionCode": 13,
+  "versionName": "1.2.8",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.8.apk",
+  "sha256": "18237fa4e90b0a326e4e8eb7979bc404c8023d1f597f86f4f537a53ebe980e89",
+  "notes": "실차 버그 수정 — ① 홈 독 단일 프리셋(P3~P5)이 안 켜지던 문제: freeform(setLaunchBounds) 옵션 제거 + NEW_TASK|RESET_TASK_IF_NEEDED|REORDER_TO_FRONT 명시 실행, 미전환 시 MULTIPLE_TASK 재시도 후 실패 토스트, 좌측 세로 레일이 실차 1792×720 dpi188(612.8dp)에서 화면 밖으로 넘쳐 스크롤에 터치가 먹히던 문제 수정(행 높이 자동 축소) ② 분할 시 왼쪽이 홈으로 남던 문제: 왼쪽 앱이 실제로 화면을 넘겨받은(onPause) 뒤 최소 180ms 여유 + 설정 간격으로 오른쪽 LAUNCH_ADJACENT 실행, 왼쪽 미전환 시 토스트 ③ 편집 모드에 프리셋 삭제 버튼(확인 다이얼로그·최소 1개 유지·인덱스 보정·즉시 반영) 추가 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
 }
