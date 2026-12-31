@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.2.9",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.9.apk",
-  "sha256": "6618b09adc4e86171ed21b8057e334c1a5358bf5483954235b89cd402dc8ba05",
-  "notes": "실차 버그 수정 — ① 비율: 설정 비율 슬라이더가 ScrollView 에 가로채이지 않고 움직임마다 즉시 저장(commit), 단일↔분할 전환에도 숨은 비율 보존, 편집 모드 끌기 취소/이탈에도 저장+토스트. 단 자유 창(enable_freeform_support)이 꺼진 기기에서는 '시스템 5:5 분할'이 항상 5:5로 열려 비율이 적용되지 않으므로 설정·편집·진단에 안내 표시 ② 상시 사이드바(독)에 ⚙ 설정 버튼 추가(NEW_TASK 로 설정 열기) ③ 프리셋 6개에서 상시 사이드바 위가 잘리고 안 움직이던 문제: 화면 높이(612.8dp)에 맞춰 자동 축소·다 넘치면 스크롤·세로 드래그로 이동+위치 저장, 홈 세로 레일도 6개+공조바 64dp에서 설정 버튼까지 다 보이게 축소 ④ 네이버지도 느린 콜드 스타트: 0.6초 MULTIPLE_TASK 재시도 제거, '여는 중…' 짧은 안내, 4초 뒤에만 표준 런처 인텐트로 1회 재시도, 분할은 왼쪽 앱 onPause 를 최대 6초까지 기다림 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
+  "versionCode": 15,
+  "versionName": "1.2.10",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.10.apk",
+  "sha256": "1fafc9b40d740da2ba48d6b608f5687e32cee215f297dfb61f1fd5c171fa7153",
+  "notes": "독 고정·프리셋만 스크롤 — ① 상시 사이드바(독): 패널 위치 고정(세로 드래그 제거), 하단 ⌂ 홈 · ⚙ 설정 · ◂ 접기 는 스크롤 밖에 항상 고정, 가운데 프리셋 목록만 ScrollView 로 위아래 스크롤(아이콘 56dp 유지) ② 홈 독: 좌·우 세로 레일과 가로 독 모두 동작 버튼(추가·편집·앱·설정) 고정, 가운데 프리셋 영역만 스크롤 ③ 상시 사이드바 ⚙ 설정을 닫으면(뒤로가기·← 홈으로) 직전 분할 프리셋을 한 번 복원 — 홈에서 연 설정은 홈으로 유지 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
 }
