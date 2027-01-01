@@ -2,7 +2,7 @@
 
 EVX 분할 런처(Byeol Drive) 자동 업데이트(OTA) 매니페스트와 APK 공개 저장소입니다.
 
-- 최신: `v1.2.13` (versionCode 18) — `evx-split-launcher-v1.2.13.apk`
+- 최신: `v1.2.14` (versionCode 19) — `evx-split-launcher-v1.2.14.apk`
 - 매니페스트: `manifest.json`
-- SHA-256: `0f1085f2e3f9fa11069871c31e84227ce973079c040daab37a953c49e95289d9`
-- 변경: v1.2.13 — 네이버지도가 예외 없이 조용히 안 뜨던 문제 복구. `LauncherApps.startMainActivity` 에 `options=null` 그대로 전달(더미 ActivityOptions 번들 제거) · 홈이 `onPause` 되지 않을 때만 도는 비잠금 자동 대체 사다리(1.8초 `Activity.startActivity` NEW_TASK만 → 3.5초 `PendingIntent.send` → 6.0초 최종 안내 + 시도한 api/flags/cmp/error 로그, `CLEAR_TASK`·`MULTIPLE_TASK` 없음, onPause/홈 복귀/새 탭에서 즉시 취소) · 시스템 → 진단 정보에 '네이버지도 실행 방식 테스트' A/B/C/D 4방식 추가
+- SHA-256: `e92608b42de24ab7d37d08bdd00cff92a6c6fc721fd1fcfce1a3796c1ed917e8`
+- 변경: v1.2.14 — 접힌 상시 사이드바 손잡이를 파란 세로 바로 변경(왼쪽 가장자리 flush · 보이는 바 6dp×68dp · 위 `#60A5FA` → 아래 `#38BDF8` 그라데이션 · 1dp 짙은 테두리 `#CC0B1220` · 옅은 그림자 · 터치 창 22dp×84dp) · 플로팅 퀵볼은 그대로 · 패널 모양 기본값 모서리 10dp · 간격 2dp(둥근 분할 테두리 기본 꺼짐 유지) · 설정 패널 모양 안내 문구 추가
