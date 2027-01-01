@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "1.2.12",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.12.apk",
-  "sha256": "c2b7ad564d871ec2d44ef3b6bf6ccbedfb46ea4a3b104550b9e1fd83d15a4820",
-  "notes": "네이버지도 실행 불가 수정 — 실행 경로를 기본 홈(Launcher3)과 똑같은 표준 경로로 통일: LauncherApps.startMainActivity(런처 컴포넌트) 우선 → 실패 시 ACTION_MAIN+CATEGORY_LAUNCHER+컴포넌트+NEW_TASK|RESET_TASK_IF_NEEDED 인텐트로 startActivity 대체 ② v1.2.11 의 '막힘' 기억과 CLEAR_TASK·MULTIPLE_TASK·REORDER_TO_FRONT 재시도 삭제(네이버지도 프리셋·앱 서랍 모두 기본 홈과 같은 경로) ③ 실패 시 최근 실행 로그에 실제 action/component/flags/api 경로/예외 남김 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
+  "versionCode": 18,
+  "versionName": "1.2.13",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.13.apk",
+  "sha256": "0f1085f2e3f9fa11069871c31e84227ce973079c040daab37a953c49e95289d9",
+  "notes": "네이버지도 조용한 무반응 복구 — ① LauncherApps.startMainActivity 에 옵션 null 그대로 전달(더미 ActivityOptions 번들 제거) ② onPause 없을 때만 도는 비잠금 자동 대체 사다리: 1.8초 Activity.startActivity(NEW_TASK만·RESET 없음) → 3.5초 PendingIntent.send → 6.0초 최종 안내 + 시도한 api/flags/cmp/error 로그 (CLEAR_TASK·MULTIPLE_TASK·막힘 기억 없음 · onPause/홈 복귀/새 탭 시 즉시 취소) ③ 시스템 → 진단 정보에 '네이버지도 실행 방식 테스트'(A. LauncherApps(opts=null) · B. startActivity(NEW_TASK만) · C. PendingIntent.send · D. nmap://map 딥링크) — 결과를 최근 실행 로그에 기록 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
 }
