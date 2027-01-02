@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.2.18",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.18.apk",
-  "sha256": "e5653b905e854dd01d0b14d9f3ac322af2f678e6d24da6ff3411162b99aeae46",
-  "notes": "실차 제보(#82624 독 크기·#82638 홈버튼·설정·#82665 이전버전 크기가 좋음) 반영 — 상시 사이드바 캡슐을 v1.2.16 의 좁은 크기(폭 96dp·안쪽 여백 8dp·프리셋 줄 62dp·구분선 블록 9dp 4+1+4)로 되돌림 · 하단 독(⌂ 홈·⚙ 설정·◂ 접기) 그림을 38→26dp·동작 줄 48→42dp·선 굵기 8.5%(약 2.2dp)로 얇고 날렵하게 다시 그림 — 홈 집 도형이 뷰 밖까지 넘쳐 캡슐 테두리에 닿고 설정 톱니가 고리와 겹쳐 굵은 별처럼 보이던 문제 수정, 설정은 고리 살에 톱니 8개가 붙은 모양 · 분할 프리셋 두 아이콘은 가로 나란히(76×56dp, 겹침 없음) 그대로 — 안짝 80dp에 좌우 5dp+ 여유 · 프리셋·하단 그림 모두 같은 중심축 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
+  "versionCode": 24,
+  "versionName": "1.2.19",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.19.apk",
+  "sha256": "e0e652f853530d116da1453dac48b9cb420a0d66ee1ae6d81479559df5d761e1",
+  "notes": "순정급 OEM 무채색 UI 리디자인(사용자 승인·뮤즈/키링 자문 반영) — ① 바탕: 불투명 남색 #0F141E → 무채색 다크 반투명 0xD1121418(rgba 18,20,24,0.82) ② 테두리: 사방 파란 박스 선(#4A5E80)·그림자 제거 → 오른쪽 가장자리 1px 흰색 8% 헤어라인만, 왼쪽 모서리 0dp(화면 왼쪽 끝 밀착 x=0)·오른쪽 모서리 12dp ③ 강조 파랑 5곳 제거: 하단 독 글리프(⌂ 홈·⚙ 설정 87% 흰색 0xDDFFFFFF · ◂ 접기 60% 0x99FFFFFF) · 선택 프리셋은 옅은 흰 필 14%(0x24FFFFFF)+왼쪽 흰 인디케이터 2.5dp(0xCCFFFFFF) · 구분선 0x14FFFFFF ④ 접힘 손잡이: 네온 파랑 그라데이션 → 무채색 다크 반투명 0xB8121418 + 안쪽 흰 알약 선 0x99FFFFFF(2dp×64dp)·테두리·그림자 없음 ⑤ 앱 아이콘: 사이드바 안에서 둥근 사각 8~10dp 컨테이너 + 채도 0.75 + 0x22FFFFFF 옅은 헤어라인(홈 화면 기존 그대로) · v1.2.18 컴팩트 치수(96/8/62/56/76/42/26/9dp) 그대로 · 패키지 com.junyoung.evxsplit·서명·권한 6개 그대로"
 }
