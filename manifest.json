@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "1.2.17",
-  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.17.apk",
-  "sha256": "6de50e13a5ffe8cf2e4e153072053bce1f0ae26634dac203641b2694db8938dd",
-  "notes": "Android 13 hidden-API 제한으로 setLaunchWindowingMode(int) 리플렉션이 NoSuchMethodException 으로 막혀도 ActivityOptions 번들에 android.activity.windowingMode=5 를 직접 주입해 자유 창 7:3 을 띄운다(리플렉션 성공 reflection_ok → 실패 시 bundle_key_fallback · 둘 다 실패 both_failed, 진단 로그에 경로와 bundle_keys=[...] 기록) · 상시 사이드바 펼침 캡슐 UI 수정 — 폭 96→120dp · 안쪽 여백 8→10dp · 프리셋 줄 62→60dp · 구분선 블록 9→15dp(프리셋·하단 컨트롤 사이 여유) · 분할 프리셋 두 아이콘을 겹치는 대각선 대신 가로 나란히(88×56dp, 겹침 없음)로 배치해 파란 선택 하이라이트 박스 안에 여유있게 정렬 · 단일 아이콘(56dp)·하단 그림(38dp) 같은 중심축 · 접힌 파란 세로 바(22×176dp 터치·6×160dp 보임) 그대로 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
+  "versionCode": 23,
+  "versionName": "1.2.18",
+  "apkUrl": "https://raw.githubusercontent.com/jroti0614-star/evx-launcher-ota/main/evx-split-launcher-v1.2.18.apk",
+  "sha256": "e5653b905e854dd01d0b14d9f3ac322af2f678e6d24da6ff3411162b99aeae46",
+  "notes": "실차 제보(#82624 독 크기·#82638 홈버튼·설정·#82665 이전버전 크기가 좋음) 반영 — 상시 사이드바 캡슐을 v1.2.16 의 좁은 크기(폭 96dp·안쪽 여백 8dp·프리셋 줄 62dp·구분선 블록 9dp 4+1+4)로 되돌림 · 하단 독(⌂ 홈·⚙ 설정·◂ 접기) 그림을 38→26dp·동작 줄 48→42dp·선 굵기 8.5%(약 2.2dp)로 얇고 날렵하게 다시 그림 — 홈 집 도형이 뷰 밖까지 넘쳐 캡슐 테두리에 닿고 설정 톱니가 고리와 겹쳐 굵은 별처럼 보이던 문제 수정, 설정은 고리 살에 톱니 8개가 붙은 모양 · 분할 프리셋 두 아이콘은 가로 나란히(76×56dp, 겹침 없음) 그대로 — 안짝 80dp에 좌우 5dp+ 여유 · 프리셋·하단 그림 모두 같은 중심축 (패키지 com.junyoung.evxsplit·서명·권한 6개 그대로)"
 }
